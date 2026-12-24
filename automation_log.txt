@@ -1,0 +1,213 @@
+
+Run started: 2026-12-24T07:29:54
+Mode: DRY RUN
+Family Photo (2).JPG -> /mnt/data/file_organizer_automation/organized/Images/family-photo.jpg [PLAN]
+Logo FINAL (1).svg -> /mnt/data/file_organizer_automation/organized/Images/logo-final.svg [PLAN]
+Meeting Notes.docx -> /mnt/data/file_organizer_automation/organized/Documents/meeting-notes.docx [PLAN]
+Project Plan (2).doc -> /mnt/data/file_organizer_automation/organized/Documents/project-plan.doc [PLAN]
+Report FINAL (2).pdf -> /mnt/data/file_organizer_automation/organized/Documents/report-final.pdf [PLAN]
+Resume - Copy.txt -> /mnt/data/file_organizer_automation/organized/Documents/resume.txt [PLAN]
+Sales Data (2).xlsx -> /mnt/data/file_organizer_automation/organized/Data/sales-data.xlsx [PLAN]
+Screenshot Copy.webp -> /mnt/data/file_organizer_automation/organized/Images/screenshot.webp [PLAN]
+archive FINAL (2).bin -> /mnt/data/file_organizer_automation/organized/Other/archive-final.bin [PLAN]
+audio sample.mp3 -> /mnt/data/file_organizer_automation/organized/Other/audio-sample.mp3 [PLAN]
+backup - Copy.zip -> /mnt/data/file_organizer_automation/organized/Other/backup.zip [PLAN]
+contacts FINAL.json -> /mnt/data/file_organizer_automation/organized/Data/contacts-final.json [PLAN]
+data - Copy.csv -> /mnt/data/file_organizer_automation/organized/Data/data.csv [PLAN]
+img_001.PNG -> /mnt/data/file_organizer_automation/organized/Images/img-001.png [PLAN]
+notes - Copy.log -> /mnt/data/file_organizer_automation/organized/Other/notes.log [PLAN]
+readme (2).md -> /mnt/data/file_organizer_automation/organized/Documents/readme.md [PLAN]
+Original files were not deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T07:30:02
+Mode: COPY
+Family Photo (2).JPG -> /mnt/data/file_organizer_automation/organized/Images/family-photo.jpg [COPIED]
+Logo FINAL (1).svg -> /mnt/data/file_organizer_automation/organized/Images/logo-final.svg [COPIED]
+Meeting Notes.docx -> /mnt/data/file_organizer_automation/organized/Documents/meeting-notes.docx [COPIED]
+Project Plan (2).doc -> /mnt/data/file_organizer_automation/organized/Documents/project-plan.doc [COPIED]
+Report FINAL (2).pdf -> /mnt/data/file_organizer_automation/organized/Documents/report-final.pdf [COPIED]
+Resume - Copy.txt -> /mnt/data/file_organizer_automation/organized/Documents/resume.txt [COPIED]
+Sales Data (2).xlsx -> /mnt/data/file_organizer_automation/organized/Data/sales-data.xlsx [COPIED]
+Screenshot Copy.webp -> /mnt/data/file_organizer_automation/organized/Images/screenshot.webp [COPIED]
+archive FINAL (2).bin -> /mnt/data/file_organizer_automation/organized/Other/archive-final.bin [COPIED]
+audio sample.mp3 -> /mnt/data/file_organizer_automation/organized/Other/audio-sample.mp3 [COPIED]
+backup - Copy.zip -> /mnt/data/file_organizer_automation/organized/Other/backup.zip [COPIED]
+contacts FINAL.json -> /mnt/data/file_organizer_automation/organized/Data/contacts-final.json [COPIED]
+data - Copy.csv -> /mnt/data/file_organizer_automation/organized/Data/data.csv [COPIED]
+img_001.PNG -> /mnt/data/file_organizer_automation/organized/Images/img-001.png [COPIED]
+notes - Copy.log -> /mnt/data/file_organizer_automation/organized/Other/notes.log [COPIED]
+readme (2).md -> /mnt/data/file_organizer_automation/organized/Documents/readme.md [COPIED]
+Original files were not deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T07:30:11
+Mode: COPY
+Family Photo (2).JPG -> /mnt/data/file_organizer_automation/organized/Images/family-photo.jpg [SKIPPED (identical copy already exists)]
+Logo FINAL (1).svg -> /mnt/data/file_organizer_automation/organized/Images/logo-final.svg [SKIPPED (identical copy already exists)]
+Meeting Notes.docx -> /mnt/data/file_organizer_automation/organized/Documents/meeting-notes.docx [SKIPPED (identical copy already exists)]
+Project Plan (2).doc -> /mnt/data/file_organizer_automation/organized/Documents/project-plan.doc [SKIPPED (identical copy already exists)]
+Report FINAL (2).pdf -> /mnt/data/file_organizer_automation/organized/Documents/report-final.pdf [SKIPPED (identical copy already exists)]
+Resume - Copy.txt -> /mnt/data/file_organizer_automation/organized/Documents/resume.txt [SKIPPED (identical copy already exists)]
+Sales Data (2).xlsx -> /mnt/data/file_organizer_automation/organized/Data/sales-data.xlsx [SKIPPED (identical copy already exists)]
+Screenshot Copy.webp -> /mnt/data/file_organizer_automation/organized/Images/screenshot.webp [SKIPPED (identical copy already exists)]
+archive FINAL (2).bin -> /mnt/data/file_organizer_automation/organized/Other/archive-final.bin [SKIPPED (identical copy already exists)]
+audio sample.mp3 -> /mnt/data/file_organizer_automation/organized/Other/audio-sample.mp3 [SKIPPED (identical copy already exists)]
+backup - Copy.zip -> /mnt/data/file_organizer_automation/organized/Other/backup.zip [SKIPPED (identical copy already exists)]
+contacts FINAL.json -> /mnt/data/file_organizer_automation/organized/Data/contacts-final.json [SKIPPED (identical copy already exists)]
+data - Copy.csv -> /mnt/data/file_organizer_automation/organized/Data/data.csv [SKIPPED (identical copy already exists)]
+img_001.PNG -> /mnt/data/file_organizer_automation/organized/Images/img-001.png [SKIPPED (identical copy already exists)]
+notes - Copy.log -> /mnt/data/file_organizer_automation/organized/Other/notes.log [SKIPPED (identical copy already exists)]
+readme (2).md -> /mnt/data/file_organizer_automation/organized/Documents/readme.md [SKIPPED (identical copy already exists)]
+Original files were not deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T12:35:44
+Mode: DRY RUN
+archive FINAL (2).bin -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\archive-final.bin [PLAN]
+audio sample.mp3 -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\audio-sample.mp3 [PLAN]
+backup - Copy.zip -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\backup.zip [PLAN]
+contacts FINAL.json -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\contacts-final.json [PLAN]
+data - Copy.csv -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\data.csv [PLAN]
+Family Photo (2).JPG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\family-photo.jpg [PLAN]
+img_001.PNG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\img-001.png [PLAN]
+Logo FINAL (1).svg -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\logo-final.svg [PLAN]
+Meeting Notes.docx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\meeting-notes.docx [PLAN]
+notes - Copy.log -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\notes.log [PLAN]
+Project Plan (2).doc -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\project-plan.doc [PLAN]
+readme (2).md -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\readme.md [PLAN]
+Report FINAL (2).pdf -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\report-final.pdf [PLAN]
+Resume - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\resume.txt [PLAN]
+Sales Data (2).xlsx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\sales-data.xlsx [PLAN]
+Screenshot Copy.webp -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\screenshot.webp [PLAN]
+Original files were not deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T12:36:04
+Mode: COPY
+archive FINAL (2).bin -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\archive-final.bin [SKIPPED (identical copy already exists)]
+audio sample.mp3 -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\audio-sample.mp3 [SKIPPED (identical copy already exists)]
+backup - Copy.zip -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\backup.zip [SKIPPED (identical copy already exists)]
+contacts FINAL.json -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\contacts-final.json [SKIPPED (identical copy already exists)]
+data - Copy.csv -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\data.csv [SKIPPED (identical copy already exists)]
+Family Photo (2).JPG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\family-photo.jpg [SKIPPED (identical copy already exists)]
+img_001.PNG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\img-001.png [SKIPPED (identical copy already exists)]
+Logo FINAL (1).svg -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\logo-final.svg [SKIPPED (identical copy already exists)]
+Meeting Notes.docx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\meeting-notes.docx [SKIPPED (identical copy already exists)]
+notes - Copy.log -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\notes.log [SKIPPED (identical copy already exists)]
+Project Plan (2).doc -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\project-plan.doc [SKIPPED (identical copy already exists)]
+readme (2).md -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\readme.md [SKIPPED (identical copy already exists)]
+Report FINAL (2).pdf -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\report-final.pdf [SKIPPED (identical copy already exists)]
+Resume - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\resume.txt [SKIPPED (identical copy already exists)]
+Sales Data (2).xlsx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\sales-data.xlsx [SKIPPED (identical copy already exists)]
+Screenshot Copy.webp -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\screenshot.webp [SKIPPED (identical copy already exists)]
+Original files were not deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T12:41:26
+Mode: COPY
+archive FINAL (2).bin -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\archive-final.bin [SKIPPED (identical file exists)]
+audio sample.mp3 -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\audio-sample.mp3 [SKIPPED (identical file exists)]
+backup - Copy.zip -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\backup.zip [SKIPPED (identical file exists)]
+contacts FINAL.json -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\contacts-final.json [SKIPPED (identical file exists)]
+data - Copy.csv -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\data.csv [SKIPPED (identical file exists)]
+Family Photo (2).JPG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\family-photo.jpg [SKIPPED (identical file exists)]
+img_001.PNG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\img-001.png [SKIPPED (identical file exists)]
+Logo FINAL (1).svg -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\logo-final.svg [SKIPPED (identical file exists)]
+Meeting Notes.docx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\meeting-notes.docx [SKIPPED (identical file exists)]
+notes - Copy.log -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\notes.log [SKIPPED (identical file exists)]
+Project Plan (2).doc -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\project-plan.doc [SKIPPED (identical file exists)]
+readme (2).md -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\readme.md [SKIPPED (identical file exists)]
+Report FINAL (2).pdf -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\report-final.pdf [SKIPPED (identical file exists)]
+Resume - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\resume.txt [SKIPPED (identical file exists)]
+Sales Data (2).xlsx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\sales-data.xlsx [SKIPPED (identical file exists)]
+Screenshot Copy.webp -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\screenshot.webp [SKIPPED (identical file exists)]
+
+Total files: 16
+Copied: 0
+Skipped: 16
+Failed: 0
+Original files were never deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T12:42:50
+Mode: COPY
+archive FINAL (2).bin -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\archive-final.bin [SKIPPED (identical file exists)]
+audio sample.mp3 -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\audio-sample.mp3 [SKIPPED (identical file exists)]
+backup - Copy.zip -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\backup.zip [SKIPPED (identical file exists)]
+contacts FINAL.json -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\contacts-final.json [SKIPPED (identical file exists)]
+data - Copy.csv -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\data.csv [SKIPPED (identical file exists)]
+Family Photo (2).JPG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\family-photo.jpg [SKIPPED (identical file exists)]
+img_001.PNG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\img-001.png [SKIPPED (identical file exists)]
+Logo FINAL (1).svg -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\logo-final.svg [SKIPPED (identical file exists)]
+Meeting Notes.docx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\meeting-notes.docx [SKIPPED (identical file exists)]
+notes - Copy.log -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\notes.log [SKIPPED (identical file exists)]
+Project Plan (2).doc -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\project-plan.doc [SKIPPED (identical file exists)]
+readme (2).md -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\readme.md [SKIPPED (identical file exists)]
+Report FINAL (2).pdf -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\report-final.pdf [SKIPPED (identical file exists)]
+Resume - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\resume.txt [SKIPPED (identical file exists)]
+Sales Data (2).xlsx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\sales-data.xlsx [SKIPPED (identical file exists)]
+Screenshot Copy.webp -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\screenshot.webp [SKIPPED (identical file exists)]
+
+Total files: 16
+Copied: 0
+Skipped: 16
+Failed: 0
+Original files were never deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T12:44:23
+Mode: COPY
+archive FINAL (2).bin -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\archive-final.bin [SKIPPED (identical file exists)]
+audio sample.mp3 -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\audio-sample.mp3 [SKIPPED (identical file exists)]
+backup - Copy.zip -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\backup.zip [SKIPPED (identical file exists)]
+Clash (1).txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\clash.txt [COPIED]
+Clash - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\clash-1.txt [COPIED]
+contacts FINAL.json -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\contacts-final.json [SKIPPED (identical file exists)]
+data - Copy.csv -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\data.csv [SKIPPED (identical file exists)]
+Family Photo (2).JPG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\family-photo.jpg [SKIPPED (identical file exists)]
+img_001.PNG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\img-001.png [SKIPPED (identical file exists)]
+Logo FINAL (1).svg -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\logo-final.svg [SKIPPED (identical file exists)]
+Meeting Notes.docx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\meeting-notes.docx [SKIPPED (identical file exists)]
+notes - Copy.log -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\notes.log [SKIPPED (identical file exists)]
+Project Plan (2).doc -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\project-plan.doc [SKIPPED (identical file exists)]
+readme (2).md -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\readme.md [SKIPPED (identical file exists)]
+Report FINAL (2).pdf -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\report-final.pdf [SKIPPED (identical file exists)]
+Resume - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\resume.txt [SKIPPED (identical file exists)]
+Sales Data (2).xlsx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\sales-data.xlsx [SKIPPED (identical file exists)]
+Screenshot Copy.webp -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\screenshot.webp [SKIPPED (identical file exists)]
+
+Total files: 18
+Copied: 2
+Skipped: 16
+Failed: 0
+Original files were never deleted or moved.
+Run finished.
+
+Run started: 2026-12-24T12:45:51
+Mode: COPY
+archive FINAL (2).bin -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\archive-final.bin [SKIPPED (identical file exists)]
+audio sample.mp3 -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\audio-sample.mp3 [SKIPPED (identical file exists)]
+backup - Copy.zip -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\backup.zip [SKIPPED (identical file exists)]
+Clash (1).txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\clash.txt [SKIPPED (identical file exists)]
+Clash - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\clash-1.txt [SKIPPED (identical file exists)]
+contacts FINAL.json -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\contacts-final.json [SKIPPED (identical file exists)]
+data - Copy.csv -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\data.csv [SKIPPED (identical file exists)]
+Family Photo (2).JPG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\family-photo.jpg [SKIPPED (identical file exists)]
+img_001.PNG -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\img-001.png [SKIPPED (identical file exists)]
+Logo FINAL (1).svg -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\logo-final.svg [SKIPPED (identical file exists)]
+Meeting Notes.docx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\meeting-notes.docx [SKIPPED (identical file exists)]
+notes - Copy.log -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Other\notes.log [SKIPPED (identical file exists)]
+Project Plan (2).doc -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\project-plan.doc [SKIPPED (identical file exists)]
+readme (2).md -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\readme.md [SKIPPED (identical file exists)]
+Report FINAL (2).pdf -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\report-final.pdf [SKIPPED (identical file exists)]
+Resume - Copy.txt -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Documents\resume.txt [SKIPPED (identical file exists)]
+Sales Data (2).xlsx -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Data\sales-data.xlsx [SKIPPED (identical file exists)]
+Screenshot Copy.webp -> C:\Users\zaina\OneDrive\Desktop\Ai Automation Internship\file_organizer_automation\organized\Images\screenshot.webp [SKIPPED (identical file exists)]
+
+Total files: 18
+Copied: 0
+Skipped: 18
+Failed: 0
+Original files were never deleted or moved.
+Run finished.

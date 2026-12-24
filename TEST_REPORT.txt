@@ -1,0 +1,58 @@
+TEST REPORT
+===========
+
+Project: Python File Organizer Automation
+Test Date: 24 December 2026
+
+SAMPLE FILES
+------------
+Original dummy files: 16
+Additional collision test files: 2
+Total source files: 18
+
+TEST RESULTS
+------------
+
+1. Dry-run test:
+   Result: PASS
+   No files copied and no log changes.
+
+2. First real run:
+   Result: PASS
+   16 files copied successfully.
+
+3. Second real run:
+   Result: PASS
+   16 identical files skipped.
+   No duplicate copies created.
+
+4. Filename cleaning:
+   Result: PASS
+   Names converted to clean lowercase format.
+
+5. Filename collision:
+   Result: PASS
+   clash.txt created.
+   clash-1.txt created.
+   No files overwritten.
+
+6. Collision rerun:
+   Result: PASS
+   Total files: 18
+   Copied: 0
+   Skipped: 18
+   Failed: 0
+
+7. Original file safety:
+   Result: PASS
+   Original files remain untouched.
+
+8. Automation logging:
+   Result: PASS
+   automation_log.txt successfully generated.
+
+FINAL RESULT
+------------
+All tested requirements passed.
+
+Status: PASS
